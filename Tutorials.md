@@ -25,3 +25,9 @@ _Seeking contributors here._
 8. Install dependencies: `npm install .` (if it fails due to memory reasons, just try again...)
 
 9. Run THiNX Client: `node index.js`
+
+10. Add following line to `/etc/rc.local` to start THiNX on boot.
+
+```
+cd /root/thinx-firmware-js && node index.js > /var/log/thinx.log &
+```
