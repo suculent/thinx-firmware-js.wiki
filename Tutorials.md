@@ -20,4 +20,6 @@ _Seeking contributors here._
 
 7. Install dependencies: `npm install .`
 
+8. Disable MQTT's readable stream as it is not supported on this HW: `export READABLE_STREAM="disable"`
+
 8. Run THiNX Client: `node index.js`
