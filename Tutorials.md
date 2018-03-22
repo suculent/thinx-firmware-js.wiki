@@ -1,5 +1,9 @@
 # Installing THiNXLib for NodeJS
 
+## Raspberry Pi
+
+_Seeking contributors here._
+
 ## Onion Omega 2+
 
 1. Connect to your Onion Omega 2+ using Terminal (the web console is missing Paste function).
