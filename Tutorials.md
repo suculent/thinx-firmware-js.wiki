@@ -4,6 +4,47 @@
 
 _Seeking contributors here._
 
+1. Update package repositories: 
+
+```
+cd / && apt-get update
+```
+
+4. Install dependencies (you may keep your nodejs of use any tutorial regarding nodejs installation): 
+
+```
+apt-get -y install unzip nodejs npm git
+```
+
+5. Download sources: 
+
+```
+git clone https://github.com/suculent/thinx-firmware-js.git
+```
+
+6. Enter directory: 
+
+```
+cd /thinx-firmware-js/
+```
+
+8. Install dependencies: 
+```
+npm install .
+``` 
+
+9. Run THiNX Client: 
+
+```
+node index.js
+```
+
+10. Add following lines to `/etc/rc.local` to start THiNX client on boot (adjust path to fit yours):
+
+```
+cd /root/thinx-firmware-js && node index.js > /var/log/thinx.log &
+```
+
 ## Onion Omega 2+
 
 * USB Swap recommended.
