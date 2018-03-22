@@ -10,9 +10,17 @@ _Seeking contributors here._
 
 1. Connect to your Onion Omega 2+ using Terminal (the web console is missing Paste function).
 
-2. Enable LEDE repositories for OPKG by uncommenting `reboot_packages` in `nano /etc/opkg/distfeeds.conf`
+2. Enable LEDE repositories for OPKG by uncommenting `reboot_packages` in `/etc/opkg/distfeeds.conf`:
 
-3. Update OPKG repositories with: `opkg update`
+```
+sudo nano /etc/opkg/distfeeds.conf
+```
+
+3. Update OPKG repositories: 
+
+```
+opkg update
+```
 
 4. Install dependencies: 
 
