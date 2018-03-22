@@ -14,20 +14,46 @@ _Seeking contributors here._
 
 3. Update OPKG repositories with: `opkg update`
 
-4. Install dependencies: `opkg install unzip nodejs npm git git-http  a-bundle`
-
-5. Download sources: `git clone https://github.com/suculent/thinx-firmware-js.git`
-
-6. Enter directory: `cd thinx-firmware-js/`
-
-7. Disable MQTT's readable stream as it is not supported on this HW: `export READABLE_STREAM="disable"`
-
-8. Install dependencies: `npm install .` (if it fails due to memory reasons, just try again...)
-
-9. Run THiNX Client: `node index.js`
-
-10. Add following line to `/etc/rc.local` to start THiNX on boot.
+4. Install dependencies: 
 
 ```
+opkg install unzip nodejs npm git git-http ca-bundle
+```
+
+5. Download sources: 
+
+```
+git clone https://github.com/suculent/thinx-firmware-js.git
+```
+
+6. Enter directory: 
+
+```
+cd thinx-firmware-js/
+```
+
+7. Disable MQTT's readable stream as it is not supported on this HW: 
+
+```
+export READABLE_STREAM="disable"
+```
+
+8. Install dependencies: 
+```
+npm install .
+``` 
+
+> If it fails due to memory reasons, just try again...
+
+9. Run THiNX Client: 
+
+```
+node index.js
+```
+
+10. Add following lines to `/etc/rc.local` to start THiNX client on boot:
+
+```
+export READABLE_STREAM="disable"
 cd /root/thinx-firmware-js && node index.js > /var/log/thinx.log &
 ```
