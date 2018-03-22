@@ -12,7 +12,7 @@ _Seeking contributors here._
 
 3. Update OPKG repositories with: `opkg update`
 
-4. Install unzip, node.js and npm: `opkg install unzip nodejs npm`
+4. Install unzip, node.js and npm: `opkg install unzip nodejs npm git git-http`
 
 5. Download sources: `wget https://github.com/suculent/thinx-firmware-js/archive/master.zip`
 
