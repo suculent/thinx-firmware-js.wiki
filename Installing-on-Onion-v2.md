@@ -80,6 +80,8 @@ git clone https://github.com/suculent/thinx-firmware-js.git
 cd thinx-firmware-js
 ```
 
+If you want to save some trouble with memory and space issues, remove the `snyk` dependency line from `package.json` now. **This is not recommended for production installs.**
+
 ## npm
 ```
 opkg install npm
